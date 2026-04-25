@@ -1,0 +1,2 @@
+*.pth filter=lfs diff=lfs merge=lfs -text
+backend/smart_bart_weights.pth.old filter=lfs diff=lfs merge=lfs -text
