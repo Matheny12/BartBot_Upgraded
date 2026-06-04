@@ -15,8 +15,8 @@ try:
     # Write it completely clean, stripping out all computer code/JSON
     with open("clean_dictionary.txt", "w", encoding="utf-8") as f:
         for word, definition in data.items():
-            # Format: "Word: Definition" with a double space between entries
-            f.write(f"{word.capitalize()}: {definition}\n\n")
+            # Format: "Word - Definition" with a double space between entries
+            f.write(f"{word.capitalize()} - {definition}\n\n")
 
     print("Success! 'clean_dictionary.txt' is built and ready to train.")
 

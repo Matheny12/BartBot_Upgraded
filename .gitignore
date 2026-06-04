@@ -1,0 +1,23 @@
+# Node / Javascript dependencies
+node_modules/
+.cache/
+dist/
+
+# Python virtual environments
+venv/
+.venv/
+ENV/
+*.pyc
+
+# IDEs and OS system junk
+.env
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+backend/smart_bart_weights.pth
+backend/smart_bart_weights.pth.old
+# Or alternatively, ignore all .pth files:
+*.pth
+

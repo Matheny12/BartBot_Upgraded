@@ -28,17 +28,17 @@ BACKEND_PID=$!
 cd ..
 
 # 2. Start the Frontend (Streamlit - BartBot)
-echo -e "\n${BLUE}[Frontend]${NC} Entering BartBot directory..."
-cd BartBot || exit
+# 2. Start the Frontend (Streamlit)
+echo -e "\n${BLUE}[Frontend]${NC} Entering frontend directory..."
+cd frontend || exit  # Changed from BartBot to frontend
 
-# Check if BartBot has its own venv (common in Streamlit setups)
+# Check if there is a venv inside frontend, otherwise it uses the root one
 if [ -d "venv" ]; then
     source venv/bin/activate
 fi
 
 echo -e "${BLUE}[Frontend]${NC} Launching Streamlit interface..."
-# We run this in the background (&)
-streamlit run BartBot.py --server.port 8501 &
+STREAMLIT_EMAIL="" python -m streamlit run BartBot.py --server.port 8501 &
 FRONTEND_PID=$!
 cd ..
 
